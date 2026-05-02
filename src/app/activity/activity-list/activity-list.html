@@ -1,0 +1,17 @@
+<div class="page-title">
+    Activity List
+</div>
+
+<a [routerLink]="`/activity/add`">
+    Add
+</a>
+
+@for (activity of activityService.activityList(); track activity.id) {
+<div>
+    <div>Id: {{activity.id}}</div>
+    <div>Name {{activity.name}}</div>
+    <a [routerLink]="`/activity/${activity.id}`">
+        Details
+    </a>
+</div>
+}

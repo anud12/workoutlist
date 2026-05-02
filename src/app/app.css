@@ -1,0 +1,62 @@
+.container {
+
+    --horizontal-padding: 15px;
+
+    padding: 0px var(--horizontal-padding) 0 var(--horizontal-padding);
+
+
+
+
+    & .header {
+        margin: 0 calc(-1 * var(--horizontal-padding)) 0 calc(-1 *var(--horizontal-padding));
+        padding: 15px var(--horizontal-padding) 15px var(--horizontal-padding);
+        display: flex;
+        background-color: #ffffff;
+        border-bottom: 1px solid #d0d0d0;
+        align-items: center;
+        & .divider {
+            flex-grow: 1;
+        }
+
+        &>a {
+
+
+
+            text-decoration: none;
+            color: inherit;
+        }
+    }
+
+    & .content {
+
+
+        & .navbar {
+            padding: 25px 0px;
+            display: flex;
+            align-items: center;
+
+            & a:not(:last-child) {
+                padding: 7.5px;
+                border: 1px solid #5e66c1;
+                color: #5e66c1;
+            }
+
+            & .divider {
+                display: inline;
+                padding: 0 7.5px;
+                text-decoration: none;
+                content: ">";
+            }
+        }
+    }
+
+}
+
+
+
+
+@media (min-width:800px) {
+    .container {
+        --horizontal-padding: 25vw;
+    }
+}

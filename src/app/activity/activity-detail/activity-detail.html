@@ -1,0 +1,20 @@
+<p>activity-detail works!</p>
+<div [attr.myCustomAttribute]="`myCustomValue ${document?.myValue}`">Given id is {{route.snapshot.paramMap.get("id")}}</div>
+<button (click)="createActivity()">
+    Create
+</button>
+
+@if (showChild()) {
+    <div>Children shown</div>
+}
+
+
+<ng-template #myFragment>
+    <div >My settings</div>
+</ng-template>
+
+
+<div>
+    Contents
+    <ng-container *ngTemplateOutlet="myFragment"/>
+</div>
